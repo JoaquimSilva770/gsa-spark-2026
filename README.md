@@ -36,7 +36,7 @@ The links marked **Python** are my five competition entries. The other code link
 | 18 | [Linux network interfaces](notes/final-week.md#day-18) | `ifconfig` | |
 | 19 | [One phrase, two readings](notes/final-week.md#day-19) | `NEEDS MUST` | |
 | 20 | [Ten quick questions](notes/final-week.md#day-20) | [All ten entries](notes/final-week.md#day-20) | |
-| 21 | [The final override](notes/final-week.md#day-21) | Countdown stopped | |
+| 21 | [The final override](notes/final-week.md#day-21) | `TECHNOMECHANISM` | |
 
 ## What I submitted
 

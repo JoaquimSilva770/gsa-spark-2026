@@ -72,9 +72,15 @@ One other detail finally made sense. Early on I'd noticed that **SAM PARIK** rea
 
 ## Day 21
 
-The day before, I'd seen an unallocated area in the game's disk manager. This time it had an Explore option. Inside was a virtual scene with the code I needed to interrupt the countdown. The game accepted the code and saved the answer.
+On Day 20 I'd noticed an unallocated partition in the game's disk manager. The next morning, when I opened **Disks** and selected that partition, a new button had appeared: **Explore**.
 
-I still had to finish the story. I ran the copy of the script from Day 20 and ended up back at the ten questions. Ellen's last email pointed to the new copy in the Day 21 folder. That one reached the thank-you screen.
+Clicking it opened a 3D space full of floating codes. I could click and drag to look around. One string stood out from the rest because it was highlighted: **`TECHNOMECHANISM`**.
+
+I entered it at the system passcode prompt in SPARKterm. The countdown stopped and the terminal confirmed: “Current operation overridden. User given elevated privileges.” The game saved `TECHNOMECHANISM` as my Day 21 answer.
+
+I still had to run Ellen's script. There were two copies of `defeat-spark.sh`. I tried the one in the Day 20 folder first, which ran with default privileges and put me straight back into the ten-question quiz.
+
+Ellen's final email pointed to the copy she'd put in the **Day 21 folder**. After the quiz replay, I entered the passcode again and ran that copy. This time the terminal showed the script running with elevated privileges. It picked up at the second step, stopped SPARK and brought up the thank-you screen.
 
 The last board I'd seen before the quiz showed 23 points. The final board showed **34 points and eighth place**. I counted the quiz once. The board didn't show time gaps, so I can't tell whether replaying it affected the ranking.
 

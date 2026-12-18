@@ -33,9 +33,15 @@ Facing Green Park from Stratton Street, I followed Piccadilly and then St James'
 
 ## Day 12
 
-The puzzle led to a fictional mailbox in Lapland. I spent time on the location clue, but once I could see the eleven messages, Prancer's reply to the puzzle thread contained the code I needed.
+I was supposed to help Santa sort genuine letters from spam. When I opened the link, all I got was **“Ho, Ho... No.”** The mailbox only accepted visitors from Lapland.
 
-I also tried both answers to a later yes/no question. One repeated the reprimand and the other closed the dialogue. I saw one point on the next leaderboard, so I counted the mailbox answer once. I've left out the personal code.
+In the system log, SPARK talked about saying hello to an old friend, the GSA Proxy. I took that literally and typed `hello GSA Proxy` into the game terminal. Nothing happened.
+
+The useful part of the clue was the proxy's job. It sat between me and the mailbox site, passing requests from one to the other. What mattered was where my request appeared to come from. The AI tools I asked refused to help me get past the location check, so I had to work that part out myself.
+
+I spoofed my IP location so the request appeared to come from Lapland. The proxy accepted it, forwarded it to the site and the inbox opened. I never had to sort any mail. The first of eleven messages, **`RE: Puzzle`** from Prancer, gave me the code I submitted.
+
+That point took me from **179th to 133rd**. I suspect quite a few entrants dropped the point because they ran into the same refusals I did, though the leaderboard couldn't tell me why anyone missed it.
 
 ## Day 13
 

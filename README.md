@@ -27,7 +27,7 @@ The links marked **Python** are my five competition entries. The other code link
 | 9 | [Maximise the sum of proper divisors relative to the number](notes/middle-rounds.md#day-9) | 83,160 | [Python](submissions/day09.py) |
 | 10 | [Expected jumps from a finite queue](notes/queue.md) | 14.0 | [Python](submissions/day10.py) |
 | 11 | [Follow a route through London](notes/middle-rounds.md#day-11) | Ada Lovelace | |
-| 12 | [Santa's mailbox](notes/middle-rounds.md#day-12) | Personal code omitted | |
+| 12 | [Santa's mailbox and the Lapland IP check](notes/middle-rounds.md#day-12) | Code from Prancer's `RE: Puzzle` | |
 | 13 | [When does a small allocation improve Sharpe?](notes/middle-rounds.md#day-13) | `C*R` | |
 | 14 | [A random knight from a1 to h8](notes/knight.md) | 213 seconds | [Linear system](analysis/day14_knight.py) |
 | 15 | [Count UK coin combinations](notes/coins.md) | 6,295,434 | [Python](submissions/day15.py) |
